@@ -52,7 +52,9 @@ Aplikacja udostępnia historię temperatur, profile obciążenia, w tym Max Load
 
 Aplikację sprawdzaliśmy na rzeczywistych konsolach CECHA, CECHC, CECHJ, CECHL, CECH-2004B, CECH-2504 oraz CECH-3000, również japońskich, na firmware 4.93 w środowiskach HEN, HEN + FrameShift, CFW Evilnat i qCFW. Dostępność poszczególnych funkcji zależy od konsoli i środowiska. Testy PS1/PS2 mają osobne wymagania. W zwykłym HEN bez aktywnego dostępu LV1 odczyt i regulacja zegarów RSX są ograniczone; regulacja nie jest dostępna. Funkcja zmiany zegarów działa w testowanym środowisku HEN + FrameShift z aktywnym LV1.
 
-Zobacz [informacje o wydaniu i znane problemy](RELEASE.md). Paczka wydaniowa po publikacji będzie dostępna w zakładce Releases.
+[Pobierz ModiLab QA PS3 – 1.0.0-beta.1 (PKG)](https://github.com/modyfikatorcasper/modilab-qa-ps3/releases/download/v1.0.0-beta.1/ModiLab-QA-PS3-1.0.0-beta.1.pkg) · [Strona wydania](https://github.com/modyfikatorcasper/modilab-qa-ps3/releases/tag/v1.0.0-beta.1)
+
+Zobacz [informacje o wydaniu i znane problemy](RELEASE.md).
 
 ## Dlaczego stworzyliśmy ModiLab QA PS3?
 
