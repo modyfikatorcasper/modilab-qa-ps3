@@ -4,7 +4,7 @@
 
 [English](README.md) · [Polski](README.pl.md) · [Galeria funkcji](GALERIA.md) · [Informacje o wydaniu](RELEASE.md)
 
-ModiLab QA PS3 stworzyliśmy na potrzeby własnego serwisu. Po kilku miesiącach prac i testów na prawdziwych konsolach chcemy udostępnić aplikację serwisantom i hobbystom. Jej zadanie jest proste: wskazać, od czego zacząć diagnostykę, oszczędzić czas i sprawdzić konsolę przed naprawą oraz po niej.
+Razem z moim zespołem stworzyliśmy ModiLab QA PS3. Po kilku miesiącach prac i testów na prawdziwych konsolach chcemy udostępnić aplikację serwisantom i hobbystom. Jej zadanie jest proste: wskazać, od czego zacząć diagnostykę, oszczędzić czas i sprawdzić konsolę przed naprawą oraz po niej.
 
 **Pierwsza darmowa beta.** Grafiki w galerii przedstawiają interfejs z przykładowymi odczytami, wyrenderowany na komputerze.
 
@@ -50,13 +50,13 @@ Aplikacja udostępnia historię temperatur, profile obciążenia, w tym Max Load
 
 ## Zgodność i beta
 
-Aplikację sprawdzaliśmy w Modibox na rzeczywistych konsolach CECHA, CECHC, CECHJ, CECHL, CECH-2004B, CECH-2504 oraz CECH-3000, również japońskich, na firmware 4.93 w środowiskach HEN, HEN + FrameShift, CFW Evilnat i qCFW. Dostępność poszczególnych funkcji zależy od konsoli i środowiska. Testy PS1/PS2 mają osobne wymagania.
+Aplikację sprawdzaliśmy na rzeczywistych konsolach CECHA, CECHC, CECHJ, CECHL, CECH-2004B, CECH-2504 oraz CECH-3000, również japońskich, na firmware 4.93 w środowiskach HEN, HEN + FrameShift, CFW Evilnat i qCFW. Dostępność poszczególnych funkcji zależy od konsoli i środowiska. Testy PS1/PS2 mają osobne wymagania. W zwykłym HEN bez aktywnego dostępu LV1 odczyt i regulacja zegarów RSX są ograniczone; regulacja nie jest dostępna. Funkcja zmiany zegarów działa w testowanym środowisku HEN + FrameShift z aktywnym LV1.
 
 Zobacz [informacje o wydaniu i znane problemy](RELEASE.md). Paczka wydaniowa po publikacji będzie dostępna w zakładce Releases.
 
 ## Dlaczego stworzyliśmy ModiLab QA PS3?
 
-Od ponad 20 lat zajmujemy się serwisowaniem konsol. Chcieliśmy zebrać w jednym miejscu narzędzia, których potrzebujemy przy blacie serwisowym, i uruchomić je bezpośrednio na PS3. Nieważne, czy jesteś doświadczonym serwisantem, hobbystą, czy po prostu chcesz sprawdzić własną konsolę. Możesz wykonać testy i dowiedzieć się, od czego zacząć diagnostykę, bez potrzeby korzystania z komputera podczas samego testowania.
+Od ponad 20 lat zajmuję się serwisowaniem konsol. Razem z zespołem chcieliśmy stworzyć aplikację, która zbierze w jednym miejscu narzędzia potrzebne do diagnostyki PS3. Mieliśmy sprzęt, doświadczenie i możliwość sprawdzenia pomysłów na prawdziwych konsolach. Nieważne, czy jesteś doświadczonym serwisantem, hobbystą, czy po prostu chcesz sprawdzić własną konsolę. Możesz wykonać testy i dowiedzieć się, od czego zacząć diagnostykę, bez potrzeby korzystania z komputera podczas samego testowania.
 
 To nasz prezent dla całej społeczności. Przez wszystkie te lata wiele osób dzieliło się z nami swoją wiedzą i pracą. Dzisiaj to my możemy dać coś od siebie.
 
@@ -64,10 +64,12 @@ To nasz prezent dla całej społeczności. Przez wszystkie te lata wiele osób d
 
 Szczególne podziękowania dla **Kafuu, Zaxo, aldostools (webMAN MOD), deank, Sage (FrameShift), Joonie, zespołu PS3HEN, aomsin2526, Evilnat, mohasi oraz Calyps0man**. Dziękujemy również wszystkim twórcom, badaczom, testerom i serwisantom, dzięki którym scena PS3 nadal żyje. Dziękujemy Lewemu, całemu naszemu zespołowi i wszystkim, którzy pomagali, podpowiadali i wspierali naszą pracę.
 
+Szczególne podziękowania dla **serwisu Modibox** za udostępnienie sprzętu i zaplecza do testów.
+
 ## Zgłaszanie błędów i kontakt
 
 Znalazłeś błąd albo otrzymałeś nietypowy wynik? Podziel się nim na naszym [Discordzie Zmodyfikowani](https://discord.gg/9Y6akmdsM) lub zostaw zgłoszenie w zakładce [GitHub Issues](https://github.com/modyfikatorcasper/modilab-qa-ps3/issues). Podaj model konsoli, firmware, wersję aplikacji i wynik testu, żebyśmy mogli sprawdzić, co się stało. Przed udostępnieniem raportu ukryj numery seryjne i dane osobowe.
 
 Będziemy analizować zgłoszenia i poprawiać aplikację. Dziękujemy, że jesteście z nami. ❤️
 
-**Modyfikator i zespół Modibox**
+**Modyfikator i zespół**
