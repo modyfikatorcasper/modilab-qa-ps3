@@ -54,4 +54,20 @@ Tested by Modibox on real CECHA, CECHC, CECHJ, CECHL, CECH-2004B, CECH-2504 and 
 
 See [release notes and known issues](RELEASE.md). The release package is listed under Releases once published.
 
-Thank you to everyone who has supported our work. We hope this helps other repair technicians and hobbyists.
+## Why we built this
+
+We have spent more than 20 years repairing consoles. We wanted to put the tools we use at the repair bench in one place, running directly on the PS3. Whether you are an experienced technician, a hobbyist or simply want to check your own console, you should be able to run the tests and understand where to start without needing a computer for the diagnostic session.
+
+This is our gift to the community. So many people have shared their time, knowledge and work over the years. Now it is our turn to give something back.
+
+## Thanks to the community
+
+A special thank you to **Kafuu, Zaxo, aldostools (webMAN MOD), deank, Sage (FrameShift), Joonie, the PS3HEN team, aomsin2526, Evilnat, mohasi, Calyps0man**, and all the developers, researchers, testers and repair technicians who have kept the PS3 scene alive. Thank you to Lewy and our team, and to everyone who shared advice, ideas or encouragement along the way.
+
+## Feedback and support
+
+Found a bug or an unexpected result? Please share your experience on our [Zmodyfikowani Discord community](https://discord.gg/9Y6akmdsM) or open an issue in [GitHub Issues](https://github.com/modyfikatorcasper/modilab-qa-ps3/issues). Include your console model, firmware, app version and the test result so we can investigate. Hide serial numbers and personal information before posting.
+
+We will work through reported issues and keep improving the application. Thank you for being part of this journey. ❤️
+
+**Modyfikator & the Modibox team**
