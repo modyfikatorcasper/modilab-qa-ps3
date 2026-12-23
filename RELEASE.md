@@ -6,10 +6,12 @@ First public beta of our PS3 diagnostic application / Pierwsza publiczna beta na
 
 ## Tested configurations / Przetestowane konfiguracje
 
-Modibox bench tests / Testy na stanowisku Modibox:
+Our hardware tests / Nasze testy na rzeczywistym sprzęcie:
 - CECHA, CECHC, CECHJ, CECHL, CECH-2004B, CECH-2504, CECH-3000 (including Japanese units / również japońskie).
 - Firmware 4.93; HEN, HEN + FrameShift, CFW Evilnat, qCFW.
 - The application runs on these tested setups. Not every module is supported in every environment. / Aplikacja działała w wymienionych konfiguracjach. Nie każda funkcja jest dostępna w każdym środowisku.
+
+**Clock control / Regulacja zegarów RSX:** standard HEN without active LV1 access does not support RSX clock adjustment. HEN + FrameShift with LV1 active was tested with this feature. / Zwykły HEN bez aktywnego dostępu LV1 nie obsługuje zmiany zegarów RSX. Funkcję sprawdziliśmy w środowisku HEN + FrameShift z aktywnym LV1.
 
 ## Known issues / Znane problemy
 
