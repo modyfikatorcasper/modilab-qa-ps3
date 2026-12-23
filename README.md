@@ -4,7 +4,7 @@
 
 [English](README.md) · [Polski](README.pl.md) · [Feature gallery](GALLERY.md) · [Release notes](RELEASE.md)
 
-We built ModiLab QA PS3 for our own repair bench. After months of development and testing on real consoles, we want to share it with repair technicians and enthusiasts. The goal is simple: find the area worth checking first, save time during diagnosis, and compare the console before and after service.
+My team and I created ModiLab QA PS3 after months of development and testing on real consoles. We want to share it with repair technicians and enthusiasts. The goal is simple: find the area worth checking first, save time during diagnosis, and compare the console before and after service.
 
 **Free first public beta.** The gallery contains PC renders of the interface with example readings, not live test results.
 
@@ -50,19 +50,21 @@ The app offers temperature histories and workload profiles, including Max Load, 
 
 ## Compatibility and beta
 
-Tested by Modibox on real CECHA, CECHC, CECHJ, CECHL, CECH-2004B, CECH-2504 and CECH-3000 consoles, including Japanese units, on firmware 4.93 across HEN, HEN + FrameShift, CFW Evilnat and qCFW configurations. Function availability depends on the console and environment. PS1/PS2 tests have separate requirements.
+Tested by us on real CECHA, CECHC, CECHJ, CECHL, CECH-2004B, CECH-2504 and CECH-3000 consoles, including Japanese units, on firmware 4.93 across HEN, HEN + FrameShift, CFW Evilnat and qCFW configurations. Function availability depends on the console and environment. PS1/PS2 tests have separate requirements.
 
 See [release notes and known issues](RELEASE.md). The release package is listed under Releases once published.
 
 ## Why we built this
 
-We have spent more than 20 years repairing consoles. We wanted to put the tools we use at the repair bench in one place, running directly on the PS3. Whether you are an experienced technician, a hobbyist or simply want to check your own console, you should be able to run the tests and understand where to start without needing a computer for the diagnostic session.
+I've spent more than 20 years repairing consoles. My team and I wanted to bring the diagnostic tools we always needed together in one application, running directly on the PS3. We had the hardware and the experience to put these ideas into practice. Whether you are an experienced technician, a hobbyist or simply want to check your own console, you should be able to run the tests and understand where to start without needing a computer for the diagnostic session.
 
 This is our gift to the community. So many people have shared their time, knowledge and work over the years. Now it is our turn to give something back.
 
 ## Thanks to the community
 
-A special thank you to **Kafuu, Zaxo, aldostools (webMAN MOD), deank, Sage (FrameShift), Joonie, the PS3HEN team, aomsin2526, Evilnat, mohasi, Calyps0man**, and all the developers, researchers, testers and repair technicians who have kept the PS3 scene alive. Thank you to Lewy and our team, and to everyone who shared advice, ideas or encouragement along the way.
+A special thank you to **Kafuu, Zaxo, aldostools (webMAN MOD), deank, Sage (FrameShift), Joonie, the PS3HEN team, aomsin2526, Evilnat, mohasi, Calyps0man**, and all the developers, researchers, testers and repair technicians who have kept the PS3 scene alive. Thank you to Lewy and everyone on our team, and to everyone who shared advice, ideas or encouragement along the way.
+
+Special thanks to the **Modibox service team** for the test hardware and workshop facilities.
 
 ## Feedback and support
 
@@ -70,4 +72,4 @@ Found a bug or an unexpected result? Please share your experience on our [Zmodyf
 
 We will work through reported issues and keep improving the application. Thank you for being part of this journey. ❤️
 
-**Modyfikator & the Modibox team**
+**Modyfikator & the team**
