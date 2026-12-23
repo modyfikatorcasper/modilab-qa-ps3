@@ -1,0 +1,288 @@
+[
+  {
+    "image": "home",
+    "en": [
+      "Dashboard",
+      "Compare total console runtime, boot count, temperatures and fan duty at a glance."
+    ],
+    "pl": [
+      "Przegląd konsoli",
+      "Zobacz czas pracy konsoli, liczbę uruchomień, temperatury i nadmuch."
+    ]
+  },
+  {
+    "image": "tile01",
+    "en": [
+      "Diagnostics",
+      "Choose an individual tool or start the seven-stage check."
+    ],
+    "pl": [
+      "Diagnostyka",
+      "Wybierz pojedynczą próbę lub uruchom siedem etapów po kolei."
+    ]
+  },
+  {
+    "image": "frank",
+    "en": [
+      "Frankenstein Mod",
+      "An example of a 40 nm RSX identification. Compare the detected variant with the factory specification."
+    ],
+    "pl": [
+      "Frankenstein Mod",
+      "Przykład rozpoznania RSX 40 nm. Porównaj wykryty wariant ze specyfikacją fabryczną."
+    ]
+  },
+  {
+    "image": "syscon",
+    "en": [
+      "SYSCON history",
+      "Read stored events and review power and thermal warnings in context."
+    ],
+    "pl": [
+      "Historia SYSCON",
+      "Przejrzyj zapisane zdarzenia i ostrzeżenia dotyczące zasilania oraz temperatur."
+    ]
+  },
+  {
+    "image": "info",
+    "en": [
+      "Console information",
+      "Check the board, firmware, flash type and available hardware readings. Missing fields are marked."
+    ],
+    "pl": [
+      "Informacje o konsoli",
+      "Sprawdź płytę, firmware, typ pamięci flash i dostępne odczyty sprzętowe. Puste pola mają oznaczenie."
+    ]
+  },
+  {
+    "image": "quick5",
+    "en": [
+      "Drive and SMART",
+      "The quick check reads SMART. Opening Drive separately also runs a verified 64 MiB temporary file test on eligible drives."
+    ],
+    "pl": [
+      "Dysk i SMART",
+      "Test kompleksowy odczytuje SMART. Po wejściu w Dysk aplikacja może też automatycznie zapisać i sprawdzić plik tymczasowy 64 MiB."
+    ]
+  },
+  {
+    "image": "link",
+    "en": [
+      "CELL ↔ RSX",
+      "Six passes check data transfer between the CPU and graphics subsystem."
+    ],
+    "pl": [
+      "Komunikacja CELL ↔ RSX",
+      "Sześć przebiegów sprawdza poprawność danych przesyłanych między procesorem a układem graficznym."
+    ]
+  },
+  {
+    "image": "memory",
+    "en": [
+      "Memory",
+      "Verify patterns in allocated XDR, RSX VRAM and local SPU memory. Check coverage and error details."
+    ],
+    "pl": [
+      "Pamięć",
+      "Sprawdź wzorce w przydzielonych obszarach XDR, VRAM i lokalnej pamięci SPU. Zobacz zakres i szczegóły błędów."
+    ]
+  },
+  {
+    "image": "power-active",
+    "en": [
+      "Power Test",
+      "Three short rounds switch between idle and high demand. Measure wall power with an external meter."
+    ],
+    "pl": [
+      "Test zasilania",
+      "Trzy rundy szybkich zmian obciążenia. Pobór energii z gniazdka sprawdzisz zewnętrznym watomierzem."
+    ]
+  },
+  {
+    "image": "controller",
+    "en": [
+      "Controller tester",
+      "Inspect buttons, pressure, raw axes, stick return, motion sensors, LEDs and rumble where supported."
+    ],
+    "pl": [
+      "Tester kontrolera",
+      "Sprawdź przyciski, nacisk, surowe osie, powrót drążków do środka, czujniki ruchu, diody i wibracje."
+    ]
+  },
+  {
+    "image": "sticks",
+    "en": [
+      "DualShock 3 · 4-pin",
+      "A USB data cable lets the tester detect the calibration layout associated with factory magnetic sticks."
+    ],
+    "pl": [
+      "DualShock 3 · 4-pin",
+      "Kabel USB do transmisji danych pozwala rozpoznać układ kalibracji wersji z fabrycznymi analogami magnetycznymi."
+    ]
+  },
+  {
+    "image": "three",
+    "en": [
+      "DualShock 3 · 3-pin",
+      "Check the board layout before choosing replacement parts. A repaired pad may have different sticks fitted."
+    ],
+    "pl": [
+      "DualShock 3 · 3-pin",
+      "Przed doborem części sprawdź konfigurację płytki. Po naprawie w padzie mogą już być inne moduły."
+    ]
+  },
+  {
+    "image": "ps1",
+    "en": [
+      "PlayStation graphics",
+      "Run a visual check of textured geometry and motion. Exit the test disc with the PS button."
+    ],
+    "pl": [
+      "Grafika PlayStation",
+      "Oceń tekstury, geometrię i ruch. Próbę zakończ przyciskiem PS."
+    ]
+  },
+  {
+    "image": "ps2",
+    "en": [
+      "PlayStation 2",
+      "Graphics check and, on supported hardware, 72 passes over 8 MiB of RDRAM. Saving the result requires a PS2 memory card assigned in XMB."
+    ],
+    "pl": [
+      "PlayStation 2",
+      "Test grafiki, a na zgodnym sprzęcie także 72 przebiegi na 8 MiB RDRAM. Zapis wyniku wymaga przypisania karty PS2 w XMB."
+    ]
+  },
+  {
+    "image": "backup",
+    "en": [
+      "Flash backup",
+      "Choose HDD or USB. Access varies by system. A logical NAND image may omit regions required for recovery."
+    ],
+    "pl": [
+      "Kopia pamięci flash",
+      "Wybierz HDD lub USB. Dostęp zależy od środowiska. Logiczny obraz NAND może nie zawierać obszarów potrzebnych do odtworzenia pamięci."
+    ]
+  },
+  {
+    "image": "avmenu",
+    "en": [
+      "Video and audio",
+      "Run the full sequence or select HDMI or picture and sound separately."
+    ],
+    "pl": [
+      "Obraz i dźwięk",
+      "Wybierz pełną sekwencję, samo HDMI albo obraz i dźwięk w bieżącym trybie."
+    ]
+  },
+  {
+    "image": "hdmi",
+    "en": [
+      "HDMI",
+      "Watch the receiver during mode changes. The console alone cannot confirm the picture on the display."
+    ],
+    "pl": [
+      "HDMI",
+      "Obserwuj telewizor podczas zmiany trybów. Prawidłowość sygnału potwierdź na odbiorniku."
+    ]
+  },
+  {
+    "image": "moving",
+    "en": [
+      "30 / 60 FPS",
+      "Compare motion on the same scene where the output supports it."
+    ],
+    "pl": [
+      "30 / 60 kl./s",
+      "Porównaj płynność tej samej sceny, jeśli pozwala na to wyjście obrazu."
+    ]
+  },
+  {
+    "image": "audio",
+    "en": [
+      "Stereo channels",
+      "Listen to the left, right and combined output to check channel routing."
+    ],
+    "pl": [
+      "Kanały stereo",
+      "Posłuchaj kolejno lewego, prawego i obu kanałów."
+    ]
+  },
+  {
+    "image": "tokin",
+    "en": [
+      "Workload profiles",
+      "Choose light, medium or demanding game simulation, or select Max Load for a stress test."
+    ],
+    "pl": [
+      "Profile obciążenia",
+      "Wybierz symulację prostej, średniej lub wymagającej gry albo osobny test Max Load."
+    ]
+  },
+  {
+    "image": "max-load",
+    "en": [
+      "Max Load · NEC/TOKIN",
+      "Follow temperatures and fan duty during sustained loads and pulses. Default duration is 15 minutes."
+    ],
+    "pl": [
+      "Max Load · NEC/TOKIN",
+      "Obserwuj temperatury i nadmuch przy długim obciążeniu i impulsach. Domyślny czas to 15 minut."
+    ]
+  },
+  {
+    "image": "pulse",
+    "en": [
+      "Dimmed test screen",
+      "After three idle minutes, readings stay visible behind the pulse animation."
+    ],
+    "pl": [
+      "Wygaszacz podczas testu",
+      "Po trzech minutach bezczynności pomiary pozostają widoczne pod animacją impulsu."
+    ]
+  },
+  {
+    "image": "report",
+    "en": [
+      "Session report",
+      "Export the session to USB or save it on the console HDD when no USB drive is present."
+    ],
+    "pl": [
+      "Raport sesji",
+      "Wyeksportuj wyniki na USB lub zapisz je na HDD, gdy brak pendrive’a."
+    ]
+  },
+  {
+    "image": "pair",
+    "en": [
+      "Before and after",
+      "Compare two runs on the same console. Read CELL and RSX temperatures alongside fan duty at the same elapsed time."
+    ],
+    "pl": [
+      "Przed i po serwisie",
+      "Porównaj dwie próby tej samej konsoli. Odczytaj temperatury CELL i RSX oraz nadmuch w tej samej minucie."
+    ]
+  },
+  {
+    "image": "quick1",
+    "en": [
+      "Full Check",
+      "Seven stages cover transfer, three memory areas, SMART, short power and AV checks. Skipped stages are reported separately."
+    ],
+    "pl": [
+      "Test kompleksowy",
+      "Siedem etapów obejmuje transfer, trzy obszary pamięci, SMART, krótką próbę zasilania i AV. Pominięte etapy mają osobny status."
+    ]
+  },
+  {
+    "image": "options",
+    "en": [
+      "Settings",
+      "Choose a theme, font, language, temperature unit and display area. Save a PNG with SELECT + R2 in supported views."
+    ],
+    "pl": [
+      "Ustawienia",
+      "Wybierz motyw, czcionkę, język, jednostkę temperatury i obszar ekranu. W obsługiwanych widokach SELECT + R2 zapisuje PNG."
+    ]
+  }
+]
