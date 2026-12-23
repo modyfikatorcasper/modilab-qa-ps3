@@ -1,0 +1,57 @@
+![ModiLab QA PS3](images/pl/cover.png)
+
+# ModiLab QA PS3 · 1.0.0-beta.1
+
+[English](README.md) · [Polski](README.pl.md) · [Galeria funkcji](GALERIA.md) · [Informacje o wydaniu](RELEASE.md)
+
+ModiLab QA PS3 stworzyliśmy na potrzeby własnego serwisu. Po kilku miesiącach prac i testów na prawdziwych konsolach chcemy udostępnić aplikację serwisantom i hobbystom. Jej zadanie jest proste: wskazać, od czego zacząć diagnostykę, oszczędzić czas i sprawdzić konsolę przed naprawą oraz po niej.
+
+**Pierwsza darmowa beta.** Grafiki w galerii przedstawiają interfejs z przykładowymi odczytami, wyrenderowany na komputerze.
+
+## Trzy najważniejsze funkcje
+
+- **Wykrywanie Frankensteina:** porównaj wykryty wariant RSX 40 lub 65 nm z konfiguracją fabryczną. Przydatne przy sprawdzaniu konsoli, w której mógł być wymieniany RSX.
+- **Max Load NEC/TOKIN:** test intensywnie obciąża CELL oraz RSX. Stworzyliśmy go, aby wykrywać niestabilność związaną z sekcją NEC/TOKIN. Jeżeli konsola wyposażona w te kondensatory wyłącza się podczas próby, zacznij diagnostykę od tej sekcji.
+- **DualShock 3:** sprawdź fabryczną konfigurację układu kalibracji analogów 3-pin lub 4-pin przez USB, bez rozbierania pada. Rozpoznasz wersję fabrycznie wykorzystującą analogi magnetyczne; po wcześniejszej naprawie w padzie mogą być inne moduły.
+
+| Frankenstein | Max Load NEC/TOKIN | DualShock 3 |
+|---|---|---|
+| ![Frankenstein](images/pl/frank.png) | ![Max Load](images/pl/max-load.png) | ![DualShock 3](images/pl/sticks.png) |
+
+## 13 modułów diagnostycznych
+
+| Moduł | Co możesz sprawdzić |
+|---|---|
+| SYSCON i logi | Historia błędów, dekoder kodów i wskazówki, od której sekcji zacząć diagnostykę. |
+| Informacje o konsoli | Model, płyta, RSX, firmware, czas pracy, liczba uruchomień i dostępne informacje sprzętowe. |
+| Dysk / SMART | Własny dekoder SMART, stan dysku i porównanie czasu pracy dysku oraz konsoli. Osobny test pliku sprawdza prędkość zapisu i odczytu. |
+| CELL ↔ RSX | Poprawność komunikacji procesora z układem graficznym. |
+| Pamięć | XDR, VRAM RSX i lokalna pamięć SPU w zakresie objętym testem. |
+| Power Test | Czy konsola wytrzymuje szybkie zmiany obciążenia. |
+| Tester kontrolera | Przyciski, analogi, drift, nacisk, czujniki, bateria, diody i wibracje, zależnie od kontrolera. |
+| PS1 / PS2 | Grafika i zgodność wsteczna oraz RDRAM na obsługiwanym sprzęcie PS2. Jeśli test na modelu z fizycznym sprzętem PS2 nie przechodzi, zacznij od sekcji PS2. |
+| Kopia flash | Kopia dostępnego obszaru pamięci flash na obsługiwanych konfiguracjach. |
+| Obraz i dźwięk | Tryby HDMI, plansze kolorów, ruch, grafika 3D oraz lewy i prawy kanał audio. |
+| Save Reports | Zapis raportu diagnostycznego na USB lub dysku konsoli. |
+| Compare Results | Porównanie temperatur i pracy wentylatora przed naprawą i po niej. |
+| Full Test | Automatyczna kontrola podstawowych funkcji w siedmiu etapach. |
+
+| SYSCON | Dysk / SMART |
+|---|---|
+| ![Historia SYSCON](images/pl/syscon.png) | ![Dysk i SMART](images/pl/quick5.png) |
+
+## Przed i po naprawie
+
+Czy wymiana pasty faktycznie pomogła, czy po prostu wentylator działa szybciej? Zapisz wynik testu przed serwisem i powtórz ten sam profil w porównywalnych warunkach po naprawie. Zestaw temperatury CELL i RSX z nadmuchem.
+
+![Porównanie wyników](images/pl/pair.png)
+
+Aplikacja udostępnia historię temperatur, profile obciążenia, w tym Max Load, oraz sterowanie wentylatorem i odczyty zegarów na zgodnych systemach. Zobacz [pełną galerię](GALERIA.md).
+
+## Zgodność i beta
+
+Aplikację sprawdzaliśmy w Modibox na rzeczywistych konsolach CECHA, CECHC, CECHJ, CECHL, CECH-2004B, CECH-2504 oraz CECH-3000, również japońskich, na firmware 4.93 w środowiskach HEN, HEN + FrameShift, CFW Evilnat i qCFW. Dostępność poszczególnych funkcji zależy od konsoli i środowiska. Testy PS1/PS2 mają osobne wymagania.
+
+Zobacz [informacje o wydaniu i znane problemy](RELEASE.md). Paczka wydaniowa po publikacji będzie dostępna w zakładce Releases.
+
+Dziękujemy wszystkim, którzy wspierają naszą pracę. Mamy nadzieję, że aplikacja przyda się innym serwisantom i hobbystom.
