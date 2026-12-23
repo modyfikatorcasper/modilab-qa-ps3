@@ -54,4 +54,20 @@ Aplikację sprawdzaliśmy w Modibox na rzeczywistych konsolach CECHA, CECHC, CEC
 
 Zobacz [informacje o wydaniu i znane problemy](RELEASE.md). Paczka wydaniowa po publikacji będzie dostępna w zakładce Releases.
 
-Dziękujemy wszystkim, którzy wspierają naszą pracę. Mamy nadzieję, że aplikacja przyda się innym serwisantom i hobbystom.
+## Dlaczego stworzyliśmy ModiLab QA PS3?
+
+Od ponad 20 lat zajmujemy się serwisowaniem konsol. Chcieliśmy zebrać w jednym miejscu narzędzia, których potrzebujemy przy blacie serwisowym, i uruchomić je bezpośrednio na PS3. Nieważne, czy jesteś doświadczonym serwisantem, hobbystą, czy po prostu chcesz sprawdzić własną konsolę. Możesz wykonać testy i dowiedzieć się, od czego zacząć diagnostykę, bez potrzeby korzystania z komputera podczas samego testowania.
+
+To nasz prezent dla całej społeczności. Przez wszystkie te lata wiele osób dzieliło się z nami swoją wiedzą i pracą. Dzisiaj to my możemy dać coś od siebie.
+
+## Podziękowania
+
+Szczególne podziękowania dla **Kafuu, Zaxo, aldostools (webMAN MOD), deank, Sage (FrameShift), Joonie, zespołu PS3HEN, aomsin2526, Evilnat, mohasi oraz Calyps0man**. Dziękujemy również wszystkim twórcom, badaczom, testerom i serwisantom, dzięki którym scena PS3 nadal żyje. Dziękujemy Lewemu, całemu naszemu zespołowi i wszystkim, którzy pomagali, podpowiadali i wspierali naszą pracę.
+
+## Zgłaszanie błędów i kontakt
+
+Znalazłeś błąd albo otrzymałeś nietypowy wynik? Podziel się nim na naszym [Discordzie Zmodyfikowani](https://discord.gg/9Y6akmdsM) lub zostaw zgłoszenie w zakładce [GitHub Issues](https://github.com/modyfikatorcasper/modilab-qa-ps3/issues). Podaj model konsoli, firmware, wersję aplikacji i wynik testu, żebyśmy mogli sprawdzić, co się stało. Przed udostępnieniem raportu ukryj numery seryjne i dane osobowe.
+
+Będziemy analizować zgłoszenia i poprawiać aplikację. Dziękujemy, że jesteście z nami. ❤️
+
+**Modyfikator i zespół Modibox**
