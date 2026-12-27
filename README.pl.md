@@ -4,9 +4,9 @@
 
 [English](README.md) · [Polski](README.pl.md) · [Galeria funkcji](GALERIA.md) · [Informacje o wydaniu](RELEASE.md)
 
-Razem z moim zespołem stworzyliśmy ModiLab QA PS3. Po kilku miesiącach prac i testów na prawdziwych konsolach chcemy udostępnić aplikację serwisantom i hobbystom. Jej zadanie jest proste: wskazać, od czego zacząć diagnostykę, oszczędzić czas i sprawdzić konsolę przed naprawą oraz po niej.
+ModiLab QA PS3 to narzędzie diagnostyczne opracowane na potrzeby naszego serwisu i testowane na rzeczywistych konsolach PlayStation 3. Pomaga serwisantom i hobbystom wytypować sekcję wymagającą sprawdzenia oraz porównać stan konsoli przed naprawą i po niej.
 
-**Pierwsza darmowa beta.** Grafiki w galerii przedstawiają interfejs z przykładowymi odczytami, wyrenderowany na komputerze.
+**Pierwsza darmowa beta.** Repozytorium zawiera pliki do pobrania, dokumentację i informacje o znanych problemach. Kod źródłowy aplikacji nie jest publiczny. ModiLab QA PS3 to odrębna aplikacja, a nie custom firmware ani oficjalne narzędzie serwisowe Sony. Grafiki w galerii są renderami przygotowanymi do prezentacji interfejsu; odczyty są przykładowe, a nie rzeczywistymi wynikami testów sprzętu.
 
 ## Trzy najważniejsze funkcje
 
@@ -50,19 +50,13 @@ Aplikacja udostępnia historię temperatur, profile obciążenia, w tym Max Load
 
 ## Zgodność i beta
 
-Aplikację sprawdzaliśmy na rzeczywistych konsolach CECHA, CECHC, CECHJ, CECHL, CECH-2004B, CECH-2504 oraz CECH-3000, również japońskich, na firmware 4.93 w środowiskach HEN, HEN + FrameShift, CFW Evilnat i qCFW. Dostępność poszczególnych funkcji zależy od konsoli i środowiska. Testy PS1/PS2 mają osobne wymagania. W zwykłym HEN bez aktywnego dostępu LV1 odczyt i regulacja zegarów RSX są ograniczone; regulacja nie jest dostępna. Funkcja zmiany zegarów działa w testowanym środowisku HEN + FrameShift z aktywnym LV1.
+Aplikację sprawdzaliśmy na rzeczywistych konsolach CECHA, CECHC, CECHJ, CECHL, CECH-2004B, CECH-2504 oraz CECH-3000, również japońskich, na firmware 4.93 w środowiskach HEN, HEN + FrameShift, CFW Evilnat i qCFW. Dostępność poszczególnych funkcji zależy od konsoli i środowiska. Testy PS1/PS2 w tej becie wymagają obsługiwanej konfiguracji pełnego CFW z Cobrą; nie są dostępne pod HEN ani qCFW. W zwykłym HEN bez aktywnego dostępu LV1 odczyt i regulacja zegarów RSX są ograniczone; regulacja nie jest dostępna. Funkcja zmiany zegarów działa w testowanym środowisku HEN + FrameShift z aktywnym LV1.
 
 [Pobierz ModiLab QA PS3 – 1.0.0-beta.1 (PKG)](https://github.com/modyfikatorcasper/modilab-qa-ps3/releases/download/v1.0.0-beta.1/ModiLab-QA-PS3-1.0.0-beta.1.pkg) · [Strona wydania](https://github.com/modyfikatorcasper/modilab-qa-ps3/releases/tag/v1.0.0-beta.1)
 
 Zobacz [informacje o wydaniu i znane problemy](RELEASE.md).
 
-## Dlaczego stworzyliśmy ModiLab QA PS3?
-
-Od ponad 20 lat zajmuję się serwisowaniem konsol. Razem z zespołem chcieliśmy stworzyć aplikację, która zbierze w jednym miejscu narzędzia potrzebne do diagnostyki PS3. Mieliśmy sprzęt, doświadczenie i możliwość sprawdzenia pomysłów na prawdziwych konsolach. Nieważne, czy jesteś doświadczonym serwisantem, hobbystą, czy po prostu chcesz sprawdzić własną konsolę. Możesz wykonać testy i dowiedzieć się, od czego zacząć diagnostykę, bez potrzeby korzystania z komputera podczas samego testowania.
-
-To nasz prezent dla całej społeczności. Przez wszystkie te lata wiele osób dzieliło się z nami swoją wiedzą i pracą. Dzisiaj to my możemy dać coś od siebie.
-
-## Podziękowania
+## Podziękowania dla społeczności
 
 Szczególne podziękowania dla **Kafuu, Zaxo, aldostools (webMAN MOD), deank, Sage (FrameShift), Joonie, zespołu PS3HEN, aomsin2526, Evilnat, mohasi oraz Calyps0man**. Dziękujemy również wszystkim twórcom, badaczom, testerom i serwisantom, dzięki którym scena PS3 nadal żyje. Dziękujemy Lewemu, całemu naszemu zespołowi i wszystkim, którzy pomagali, podpowiadali i wspierali naszą pracę.
 
@@ -72,6 +66,6 @@ Szczególne podziękowania dla **serwisu Modibox** za udostępnienie sprzętu i 
 
 Znalazłeś błąd albo otrzymałeś nietypowy wynik? Podziel się nim na naszym [Discordzie Zmodyfikowani](https://discord.gg/9Y6akmdsM) lub zostaw zgłoszenie w zakładce [GitHub Issues](https://github.com/modyfikatorcasper/modilab-qa-ps3/issues). Podaj model konsoli, firmware, wersję aplikacji i wynik testu, żebyśmy mogli sprawdzić, co się stało. Przed udostępnieniem raportu ukryj numery seryjne i dane osobowe.
 
-Będziemy analizować zgłoszenia i poprawiać aplikację. Dziękujemy, że jesteście z nami. ❤️
+Do zgłoszenia dołącz kroki odtworzenia błędu. Nie udostępniaj zrzutów pamięci flash ani prywatnych identyfikatorów.
 
 **Modyfikator i zespół**
